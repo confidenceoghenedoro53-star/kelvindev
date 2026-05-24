@@ -1,0 +1,58 @@
+/* Sign-in strip styling */
+.signin-strip {
+    background: white;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: center;
+}
+
+.signin-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.signin-container input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 200px;
+}
+
+.signin-btn {
+    background: #0066cc;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Hero Promo Section */
+.hero-promo {
+    background: url('your-background-image.jpg') no-repeat center center/cover;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 10%;
+}
+
+.promo-card {
+    background: white;
+    padding: 40px;
+    max-width: 400px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card-visual {
+    width: 350px;
+    height: 200px;
+    background: linear-gradient(135deg, #001a33, #004a99);
+    color: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}

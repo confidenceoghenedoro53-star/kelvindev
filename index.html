@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lolipop Bank - Modern Digital Banking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadHomepageStats()">
+
+    <!-- TOP HEADER (FDIC Notice Style) -->
+    <div style="background: #f4f4f4; text-align: center; font-size: 12px; padding: 5px; color: #333; border-bottom: 1px solid #ddd;">
+        <strong>Lolipop Bank</strong> - Backed by the full faith and credit of modern technology.
+    </div>
+
+    <!-- NAVIGATION BAR -->
+    <div class="navbar">
+        <div class="logo">Lolipop Bank</div>
+        <div class="nav-links">
+            <a href="index.html">Credit Cards</a>
+            <a href="#">Checking & Savings</a>
+            <a href="#">Business</a>
+            <a href="login.html" style="font-weight: bold; color: #004a99;">Sign In</a>
+        </div>
+    </div>
+
+    <!-- SIGN-IN STRIP (Directly under Nav) -->
+    <div class="signin-strip">
+        <div class="signin-container">
+            <input type="text" placeholder="Username" id="user-input">
+            <input type="password" placeholder="Password" id="pass-input">
+            <button class="signin-btn">Sign In</button>
+            <div class="signin-links">
+                <a href="#">Forgot username or password?</a>
+                <a href="signup.html">Set up online access</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO PROMO SECTION -->
+    <section class="hero-promo">
+        <div class="promo-card">
+            <h1>Get unlimited 2x business miles</h1>
+            <p>Banking is complicated, earning rewards shouldn't be.</p>
+            <button class="btn">Explore this offer</button>
+        </div>
+        <div class="promo-image">
+            <!-- Representing the card image from your reference -->
+            <div class="card-visual">
+                <h3>Lolipop Bank</h3>
+                <p>VENTURE X BUSINESS</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS (Keep your counting numbers here) -->
+    <section class="stats">
+        <h2>Trusted By Thousands</h2>
+        <div class="stat-grid">
+            <div class="stat">
+                <h2 id="usersCount">0</h2>
+                <p>Active Users</p>
+            </div>
+            <div class="stat">
+                <h2 id="transactionCount">0</h2>
+                <p>Transactions Processed</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="footer">
+        © 2026 Lolipop Bank. All rights reserved. | Secure Digital Banking Platform
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
